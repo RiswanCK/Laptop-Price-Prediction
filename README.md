@@ -123,7 +123,7 @@ Laptop_Price_Prediction/
 ### 1. Clone the Repository
 
 ```bash
-git clone YOUR_GITHUB_REPOSITORY_URL
+git clone https://github.com/RiswanCK/Laptop-Price-Prediction
 ```
 
 ### 2. Navigate to the Project Folder
